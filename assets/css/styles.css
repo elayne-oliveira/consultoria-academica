@@ -3640,6 +3640,29 @@ body {
   background: #fff;
 }
 
+.founder-lattes {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--bg);
+}
+
+.founder-lattes img {
+  width: min(32%, 130px);
+  height: auto;
+  border-radius: 8px;
+}
+
+.founder-lattes > div {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+}
+
 .service-category-visual .service-category-number {
   position: absolute;
   right: -9px;
