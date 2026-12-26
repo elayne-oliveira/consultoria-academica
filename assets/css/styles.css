@@ -3635,6 +3635,11 @@ body {
   object-position: center;
 }
 
+.service-category-logo {
+  object-fit: contain;
+  background: #fff;
+}
+
 .service-category-visual .service-category-number {
   position: absolute;
   right: -9px;
