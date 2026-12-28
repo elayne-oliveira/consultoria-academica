@@ -3761,6 +3761,41 @@ body {
   padding: 20px 30px 24px 106px;
 }
 
+.service-detail {
+  max-width: 900px;
+  line-height: 1.65;
+}
+
+.service-detail h3 {
+  margin: 24px 0 12px;
+  color: var(--brand);
+  font-size: 1.25rem;
+}
+
+.service-detail h3:first-child {
+  margin-top: 0;
+}
+
+.service-detail h4 {
+  margin: 20px 0 6px;
+  font-size: 1.05rem;
+}
+
+.service-detail p,
+.service-detail ul {
+  margin: 6px 0 12px;
+}
+
+.service-detail ul {
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.service-detail-note {
+  padding: 12px 16px;
+  border-left: 3px solid var(--brand);
+}
+
 .service-items {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
