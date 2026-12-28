@@ -3234,6 +3234,16 @@ body {
   font-weight: 500;
 }
 
+.hero-content .hero-title-wrapper {
+  margin-bottom: 0;
+}
+
+.hero-content .hero-subtitle {
+  margin-top: 12px;
+  padding-left: 0;
+  border-left: 0;
+}
+
 .hero-subtitle {
   max-width: 570px;
   margin: 27px 0 0;
