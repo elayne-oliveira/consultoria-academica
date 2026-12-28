@@ -3796,6 +3796,54 @@ body {
   border-left: 3px solid var(--brand);
 }
 
+.service-detail .service-detail-intro {
+  color: var(--muted);
+}
+
+.service-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 16px 0 24px;
+}
+
+.service-detail-card {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.service-detail-card h4 {
+  margin: 0 0 10px;
+  color: var(--text);
+}
+
+.service-detail-card p:last-child,
+.service-detail-card ul:last-child {
+  margin-bottom: 0;
+}
+
+.service-detail-card li::marker {
+  color: var(--brand-dark);
+}
+
+.service-detail .service-detail-note {
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  background: var(--bg);
+}
+
+@media (max-width: 700px) {
+  .service-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-detail-card {
+    padding: 14px;
+  }
+}
+
 .service-items {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
