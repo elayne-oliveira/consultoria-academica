@@ -4106,3 +4106,20 @@ body {
     gap: 8px;
   }
 }
+
+.hero .hero-graduation-photo {
+  width: min(100%, 370px);
+  aspect-ratio: auto;
+  overflow: hidden;
+  border: 5px solid var(--surface);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.hero .hero-graduation-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
