@@ -4107,23 +4107,4 @@ body {
   }
 }
 
-.hero .hero-portrait-card {
-  width: min(100%, 326px);
-  aspect-ratio: auto;
-  padding: 8px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--surface);
-  box-shadow: 0 8px 22px var(--line);
-}
-
-.hero .hero-portrait-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain;
-  border-radius: 0;
-}
 
