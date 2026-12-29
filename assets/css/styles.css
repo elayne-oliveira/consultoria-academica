@@ -4110,7 +4110,7 @@ body {
 .hero .hero-portrait-card {
   width: min(100%, 360px);
   aspect-ratio: auto;
-  padding: 12px;
+  padding: clamp(20px, 7%, 28px);
   overflow: hidden;
   border: 1px solid var(--brand);
   border-radius: var(--radius-lg);
@@ -4124,6 +4124,6 @@ body {
   height: auto;
   aspect-ratio: auto;
   object-fit: contain;
-  border-radius: 8px;
+  border-radius: 0;
 }
 
