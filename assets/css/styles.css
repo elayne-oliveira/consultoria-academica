@@ -4108,14 +4108,14 @@ body {
 }
 
 .hero .hero-portrait-card {
-  width: min(100%, 360px);
+  width: min(100%, 326px);
   aspect-ratio: auto;
-  padding: clamp(20px, 7%, 28px);
+  padding: 8px;
   overflow: hidden;
-  border: 1px solid var(--brand);
-  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
   background: var(--surface);
-  box-shadow: var(--shadow);
+  box-shadow: 0 8px 22px var(--line);
 }
 
 .hero .hero-portrait-card img {
