@@ -4111,7 +4111,8 @@ body {
   width: min(100%, 370px);
   aspect-ratio: auto;
   overflow: hidden;
-  border: 5px solid var(--surface);
+  padding: 5px;
+  border: 2px solid var(--brand);
   border-radius: var(--radius-lg);
   background: var(--surface);
   box-shadow: var(--shadow);
@@ -4121,5 +4122,19 @@ body {
   display: block;
   width: 100%;
   height: auto;
-  object-fit: contain;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 65%;
+  border-radius: calc(var(--radius-lg) - 6px);
+}
+
+.hero .hero-graduation-photo::after {
+  display: block;
+  position: absolute;
+  inset: 5px;
+  border-radius: calc(var(--radius-lg) - 6px);
+  background: url("../images/profile/elayne-formatura.png") center 65% / cover;
+  filter: blur(2px);
+  mask-image: radial-gradient(ellipse at center, transparent 45%, #000 85%);
+  pointer-events: none;
 }
