@@ -4128,4 +4128,101 @@ body {
   }
 }
 
+/* Navegação e informações institucionais */
+.hero {
+  background: linear-gradient(115deg, var(--bg) 45%, var(--surface, var(--bg)) 100%);
+}
+
+.testimonials-header {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 18px;
+}
+
+.service-shortcuts,
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.service-shortcuts {
+  margin: 16px 0 22px;
+}
+
+.service-shortcuts a {
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--brand-dark);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.service-shortcuts a:hover,
+.footer-links a:hover {
+  color: var(--brand-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.service-category-title[id] {
+  scroll-margin-top: 24px;
+}
+
+.footer-content {
+  display: grid;
+  gap: 16px;
+  text-align: left;
+}
+
+.footer-content strong {
+  color: var(--brand-dark);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+}
+
+.footer-content p {
+  margin: 0;
+}
+
+.footer-links {
+  gap: 10px 22px;
+}
+
+.footer-links a {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.founder-intro {
+  margin: 16px 0 22px;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .site-navigation {
+    gap: 10px 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-navigation {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+
+  .site-navigation a {
+    padding: 4px 0;
+    font-size: 0.85rem;
+  }
+
+  .service-shortcuts {
+    gap: 8px;
+  }
+}
+
 
