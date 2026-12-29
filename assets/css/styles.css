@@ -4129,6 +4129,111 @@ body {
 }
 
 /* Navegação e informações institucionais */
+.service-shortcuts a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--brand);
+  background: var(--navy);
+  color: var(--surface);
+}
+
+.service-shortcuts svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-shortcuts a[aria-current="true"],
+.service-shortcuts a:hover {
+  background: var(--brand);
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.service-shortcuts a[aria-current="true"] svg,
+.service-shortcuts a:hover svg {
+  stroke: var(--navy);
+}
+
+.service-category-featured > summary {
+  grid-template-columns: minmax(190px, 34%) minmax(0, 1fr) 40px;
+  gap: clamp(18px, 3vw, 38px);
+  padding: clamp(16px, 2.5vw, 30px);
+}
+
+.service-category-featured .service-category-visual {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  max-width: 330px;
+  overflow: hidden;
+  border: 2px solid var(--brand);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+}
+
+.service-category-featured .service-category-image {
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.service-category-featured .service-category-title {
+  color: var(--navy);
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  text-transform: none;
+}
+
+.featured-service-list {
+  display: grid;
+  gap: 5px;
+  margin: 12px 0 4px;
+  color: var(--navy);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.featured-service-list > span::before {
+  display: inline-grid;
+  width: 18px;
+  height: 18px;
+  margin-right: 9px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--brand);
+  color: var(--surface);
+  content: "✓";
+  font-size: 0.75rem;
+}
+
+.featured-expand-label {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 700px) {
+  .service-category-featured > summary {
+    grid-template-columns: minmax(0, 1fr) 32px;
+    gap: 14px;
+  }
+
+  .service-category-featured .service-category-visual {
+    grid-column: 1 / -1;
+    max-width: 240px;
+    justify-self: center;
+  }
+
+  .service-category-featured .service-category-toggle {
+    width: 32px;
+    height: 32px;
+  }
+}
+
 .services-banner {
   position: relative;
   isolation: isolate;
