@@ -10,6 +10,7 @@
   --line: rgba(106, 81, 63, 0.14);
   --brand: #c49a5a;
   --brand-dark: #b88a45;
+  --navy: #142540;
   --accent: #c49a5a;
   --hero: #faf7f2;
   --shadow: 0 16px 36px rgba(43, 43, 43, 0.08);
@@ -3768,7 +3769,7 @@ body {
 
 .service-detail h3 {
   margin: 24px 0 12px;
-  color: var(--brand);
+  color: var(--navy);
   font-size: 1.25rem;
 }
 
@@ -3803,6 +3804,7 @@ body {
 .service-detail-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
   gap: 14px;
   margin: 16px 0 24px;
 }
@@ -3817,7 +3819,67 @@ body {
 
 .service-detail-card h4 {
   margin: 0 0 10px;
-  color: var(--text);
+  color: var(--navy);
+}
+
+.service-detail-icon {
+  display: inline-grid;
+  width: 1.8em;
+  height: 1.8em;
+  place-items: center;
+  vertical-align: middle;
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--brand-dark);
+}
+
+.service-detail-icon svg {
+  width: 1.1em;
+  height: 1.1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-detail-expand {
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.service-detail-expand > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  color: var(--navy);
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.service-detail-expand > summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-detail-expand > summary::after {
+  flex: 0 0 auto;
+  color: var(--brand-dark);
+  content: "+";
+  font-size: 1.2rem;
+}
+
+.service-detail-expand[open] > summary::after {
+  content: "−";
+}
+
+.service-detail-expand > summary:focus-visible {
+  outline: 2px solid var(--brand-dark);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 .service-detail-card p:last-child,
