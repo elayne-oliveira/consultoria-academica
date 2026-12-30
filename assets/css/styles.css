@@ -4223,6 +4223,40 @@ body {
   font-size: 0.8rem;
 }
 
+.service-category-featured .featured-quote-button {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 10px;
+  margin-top: 10px;
+  padding: 9px 18px;
+  border: 2px solid var(--brand);
+  border-radius: 999px;
+  background: var(--navy);
+  color: #ffffff;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.featured-quote-button svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-category-featured .featured-quote-button:hover,
+.service-category-featured .featured-quote-button:focus-visible {
+  background: var(--brand);
+  color: var(--navy);
+}
+
 @media (max-width: 700px) {
   .service-category-featured > summary {
     grid-template-columns: minmax(0, 1fr) 32px;
