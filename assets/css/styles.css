@@ -4134,8 +4134,11 @@ body {
   align-items: center;
   gap: 9px;
   border: 1px solid var(--brand);
+  border-radius: var(--radius-md);
   background: var(--navy);
-  color: var(--surface);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(20, 37, 64, 0.14);
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .service-shortcuts svg {
@@ -4148,16 +4151,20 @@ body {
   stroke-linejoin: round;
 }
 
-.service-shortcuts a[aria-current="true"],
-.service-shortcuts a:hover {
-  background: var(--brand);
+.service-shortcuts a[aria-current="true"] {
+  background: #edc477;
   color: var(--navy);
   text-decoration: none;
 }
 
-.service-shortcuts a[aria-current="true"] svg,
-.service-shortcuts a:hover svg {
+.service-shortcuts a[aria-current="true"] svg {
   stroke: var(--navy);
+}
+
+.service-shortcuts a:hover,
+.service-shortcuts a:focus-visible {
+  box-shadow: 0 0 0 2px var(--brand);
+  text-decoration: none;
 }
 
 .service-category-featured > summary {
@@ -4352,17 +4359,14 @@ body {
 }
 
 .service-shortcuts a {
-  padding: 8px 14px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--bg);
-  color: var(--brand-dark);
-  font-size: 0.88rem;
+  min-height: 46px;
+  padding: 9px 18px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.2rem;
   font-weight: 600;
   text-decoration: none;
 }
 
-.service-shortcuts a:hover,
 .footer-links a:hover {
   color: var(--brand-dark);
   text-decoration: underline;
